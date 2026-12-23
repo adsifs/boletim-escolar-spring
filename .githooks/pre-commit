@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+echo "[PRE-COMMIT] Executando testes Maven..."
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+git checkout-index --all --prefix="$tmp/"
+if (cd "$tmp" && mvn -B -ntp test); then
+echo "[PRE-COMMIT] Commit permitido."
+else
+echo "[PRE-COMMIT] Commit bloqueado!"
+exit 1
+fi
