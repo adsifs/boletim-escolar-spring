@@ -56,10 +56,10 @@ public class BoletimService {
     }
 
     private StatusAprovacao definirStatus(double media) {
-        if (media >= notaAprovacao) {
+        if (media >= 7) {
             return StatusAprovacao.APROVADO;
         }
-        if (media >= notaRecuperacao) {
+        if (media >= 5) {
             return StatusAprovacao.RECUPERACAO;
         }
         return StatusAprovacao.REPROVADO;
