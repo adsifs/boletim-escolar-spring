@@ -1,7 +1,31 @@
 # 🎓 Boletim Escolar — Testes Unitários e de Integração em Java
 
 Projeto didático desenvolvido em **Java 17**, **Maven** e **Spring Boot** para demonstrar na prática a evolução de testes automatizados: começando por testes unitários puros, passando por isolamento com **Stubs** e **Mocks**, até chegar a testes fatiados (`@WebMvcTest`) e testes de integração de ponta a ponta (`@SpringBootTest` + banco H2).
+## 👨‍💻 Minha contribuição — AV2
 
+**Desenvolvedor:** Gilberto Vieira Barreto  
+**Instituição:** Instituto Federal de Sergipe (IFS)  
+**Disciplina:** Tópicos 1 — Análise e Desenvolvimento de Sistemas
+
+Este repositório é um *fork* do [projeto didático original](https://github.com/adsifs/boletim-escolar-spring). Minha contribuição acadêmica concentrou-se na correção de uma regra de negócio e na implementação de mecanismos de qualidade e automação de testes.
+
+### Atividades realizadas
+
+- **Correção da regra de negócio:** ajuste da classe `BoletimService` para respeitar os limites configuráveis de aprovação e recuperação.
+- **Testes automatizados:** execução e validação dos 12 testes existentes, sem falhas após a correção.
+- **Integração contínua (CI):** configuração do GitHub Actions para executar os testes Maven automaticamente.
+- **Git Hook `pre-commit`:** implementação de uma verificação local que impede commits quando os testes falham.
+- **Proteção de branch:** demonstração do bloqueio de um Pull Request com teste propositalmente incorreto.
+
+### Documentação e resultados
+
+Os procedimentos, resultados, evidências e o link do vídeo de demonstração estão disponíveis no documento:
+
+[AV2 — Relatório de entrega e demonstração](ENTREGA_GILBERTO_BARRETO.md)
+
+**Tecnologias utilizadas:** Java, Spring Boot, Maven, JUnit 5, Git, GitHub Actions e PowerShell.
+
+**Autoria:** o projeto-base pertence aos autores originais. As alterações e automações descritas nesta seção correspondem à minha contribuição acadêmica.
 ---
 
 ## 🎯 O Problema Trabalhado
